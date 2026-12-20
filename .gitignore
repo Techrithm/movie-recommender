@@ -21,5 +21,6 @@ Thumbs.db
 # Editor files
 .vscode/
 
-# Anaconda / Jupyter generated files
+# Anaconda / virtual / Jupyter generated files
 anaconda_projects/db/
+.virtual_documents/
