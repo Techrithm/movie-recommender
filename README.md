@@ -58,7 +58,7 @@ movie-recommender/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Techrithm/movie-recommender.git
 cd movie-recommender
 ```
 
@@ -89,18 +89,3 @@ Open `movie-recommender.ipynb` in Jupyter Notebook and execute the cells sequent
 This project uses the **TMDB 5000 Movies and Credits** datasets.
 
 The datasets contain movie metadata, including titles, overviews, genres, keywords, cast, and crew information.
-
-## Future Improvements
-
-- Build an interactive web application using Streamlit.
-- Display movie posters and additional information.
-- Improve the recommendation interface.
-- Deploy the recommendation system online.
-
-## Author
-
-**Your Name**
-
----
-
-If you found this project useful, consider giving the repository a star!
